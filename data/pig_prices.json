@@ -1,4 +1,2726 @@
 {
-  "meta": null,
-  "daily": []
+  "meta": {
+    "source": "축산물품질평가원 축산물등급판정정보(OpenAPI)",
+    "license": "공공누리 제1유형(출처표시)",
+    "criteria": "돼지도체 탕박(등외 제외 · 제주 제외 · pigGrade 단일/N)",
+    "modeLabel": "돼지도체 등급별(단일호출·egradeExceptYn=N)",
+    "modeMatched": true,
+    "updatedAt": "2027-01-01 18:49 KST",
+    "count": 452,
+    "remainingDays": 0
+  },
+  "daily": [
+    {
+      "date": "2025-03-18",
+      "weekday": "화",
+      "price": 5448,
+      "headCount": 1571
+    },
+    {
+      "date": "2025-03-19",
+      "weekday": "수",
+      "price": 5445,
+      "headCount": 1582
+    },
+    {
+      "date": "2025-03-20",
+      "weekday": "목",
+      "price": 5399,
+      "headCount": 1445
+    },
+    {
+      "date": "2025-03-21",
+      "weekday": "금",
+      "price": 5133,
+      "headCount": 982
+    },
+    {
+      "date": "2025-03-24",
+      "weekday": "월",
+      "price": 5312,
+      "headCount": 1768
+    },
+    {
+      "date": "2025-03-25",
+      "weekday": "화",
+      "price": 5382,
+      "headCount": 1490
+    },
+    {
+      "date": "2025-03-26",
+      "weekday": "수",
+      "price": 5352,
+      "headCount": 1600
+    },
+    {
+      "date": "2025-03-27",
+      "weekday": "목",
+      "price": 5365,
+      "headCount": 1512
+    },
+    {
+      "date": "2025-03-28",
+      "weekday": "금",
+      "price": 5094,
+      "headCount": 853
+    },
+    {
+      "date": "2025-03-31",
+      "weekday": "월",
+      "price": 5291,
+      "headCount": 1630
+    },
+    {
+      "date": "2025-04-01",
+      "weekday": "화",
+      "price": 5413,
+      "headCount": 1600
+    },
+    {
+      "date": "2025-04-02",
+      "weekday": "수",
+      "price": 5409,
+      "headCount": 1443
+    },
+    {
+      "date": "2025-04-03",
+      "weekday": "목",
+      "price": 5500,
+      "headCount": 1457
+    },
+    {
+      "date": "2025-04-04",
+      "weekday": "금",
+      "price": 5412,
+      "headCount": 686
+    },
+    {
+      "date": "2025-04-07",
+      "weekday": "월",
+      "price": 5588,
+      "headCount": 1659
+    },
+    {
+      "date": "2025-04-08",
+      "weekday": "화",
+      "price": 5678,
+      "headCount": 1569
+    },
+    {
+      "date": "2025-04-09",
+      "weekday": "수",
+      "price": 5598,
+      "headCount": 1625
+    },
+    {
+      "date": "2025-04-10",
+      "weekday": "목",
+      "price": 5565,
+      "headCount": 1470
+    },
+    {
+      "date": "2025-04-11",
+      "weekday": "금",
+      "price": 5405,
+      "headCount": 845
+    },
+    {
+      "date": "2025-04-14",
+      "weekday": "월",
+      "price": 5703,
+      "headCount": 1489
+    },
+    {
+      "date": "2025-04-15",
+      "weekday": "화",
+      "price": 5773,
+      "headCount": 1497
+    },
+    {
+      "date": "2025-04-16",
+      "weekday": "수",
+      "price": 5710,
+      "headCount": 1517
+    },
+    {
+      "date": "2025-04-17",
+      "weekday": "목",
+      "price": 5726,
+      "headCount": 1603
+    },
+    {
+      "date": "2025-04-18",
+      "weekday": "금",
+      "price": 5472,
+      "headCount": 950
+    },
+    {
+      "date": "2025-04-21",
+      "weekday": "월",
+      "price": 5695,
+      "headCount": 1640
+    },
+    {
+      "date": "2025-04-22",
+      "weekday": "화",
+      "price": 5793,
+      "headCount": 1476
+    },
+    {
+      "date": "2025-04-23",
+      "weekday": "수",
+      "price": 5717,
+      "headCount": 1650
+    },
+    {
+      "date": "2025-04-24",
+      "weekday": "목",
+      "price": 5736,
+      "headCount": 1551
+    },
+    {
+      "date": "2025-04-25",
+      "weekday": "금",
+      "price": 5770,
+      "headCount": 718
+    },
+    {
+      "date": "2025-04-28",
+      "weekday": "월",
+      "price": 5798,
+      "headCount": 2009
+    },
+    {
+      "date": "2025-04-29",
+      "weekday": "화",
+      "price": 5798,
+      "headCount": 1820
+    },
+    {
+      "date": "2025-04-30",
+      "weekday": "수",
+      "price": 5714,
+      "headCount": 1889
+    },
+    {
+      "date": "2025-05-01",
+      "weekday": "목",
+      "price": 5685,
+      "headCount": 1677
+    },
+    {
+      "date": "2025-05-02",
+      "weekday": "금",
+      "price": 5172,
+      "headCount": 226
+    },
+    {
+      "date": "2025-05-05",
+      "weekday": "월",
+      "price": 5701,
+      "headCount": 1070
+    },
+    {
+      "date": "2025-05-06",
+      "weekday": "화",
+      "price": 5597,
+      "headCount": 1159
+    },
+    {
+      "date": "2025-05-07",
+      "weekday": "수",
+      "price": 5765,
+      "headCount": 2040
+    },
+    {
+      "date": "2025-05-08",
+      "weekday": "목",
+      "price": 5734,
+      "headCount": 1850
+    },
+    {
+      "date": "2025-05-09",
+      "weekday": "금",
+      "price": 5503,
+      "headCount": 292
+    },
+    {
+      "date": "2025-05-12",
+      "weekday": "월",
+      "price": 5763,
+      "headCount": 1837
+    },
+    {
+      "date": "2025-05-13",
+      "weekday": "화",
+      "price": 5777,
+      "headCount": 1677
+    },
+    {
+      "date": "2025-05-14",
+      "weekday": "수",
+      "price": 5817,
+      "headCount": 1635
+    },
+    {
+      "date": "2025-05-15",
+      "weekday": "목",
+      "price": 5761,
+      "headCount": 1508
+    },
+    {
+      "date": "2025-05-16",
+      "weekday": "금",
+      "price": 5673,
+      "headCount": 933
+    },
+    {
+      "date": "2025-05-19",
+      "weekday": "월",
+      "price": 5805,
+      "headCount": 1692
+    },
+    {
+      "date": "2025-05-20",
+      "weekday": "화",
+      "price": 5800,
+      "headCount": 1703
+    },
+    {
+      "date": "2025-05-21",
+      "weekday": "수",
+      "price": 5747,
+      "headCount": 1678
+    },
+    {
+      "date": "2025-05-22",
+      "weekday": "목",
+      "price": 5826,
+      "headCount": 1494
+    },
+    {
+      "date": "2025-05-23",
+      "weekday": "금",
+      "price": 5653,
+      "headCount": 242
+    },
+    {
+      "date": "2025-05-26",
+      "weekday": "월",
+      "price": 5919,
+      "headCount": 1682
+    },
+    {
+      "date": "2025-05-27",
+      "weekday": "화",
+      "price": 6036,
+      "headCount": 1553
+    },
+    {
+      "date": "2025-05-28",
+      "weekday": "수",
+      "price": 5994,
+      "headCount": 1696
+    },
+    {
+      "date": "2025-05-29",
+      "weekday": "목",
+      "price": 6145,
+      "headCount": 1551
+    },
+    {
+      "date": "2025-05-30",
+      "weekday": "금",
+      "price": 6054,
+      "headCount": 845
+    },
+    {
+      "date": "2025-06-02",
+      "weekday": "월",
+      "price": 5986,
+      "headCount": 2070
+    },
+    {
+      "date": "2025-06-04",
+      "weekday": "수",
+      "price": 6038,
+      "headCount": 2044
+    },
+    {
+      "date": "2025-06-05",
+      "weekday": "목",
+      "price": 5919,
+      "headCount": 1926
+    },
+    {
+      "date": "2025-06-06",
+      "weekday": "금",
+      "price": 6025,
+      "headCount": 87
+    },
+    {
+      "date": "2025-06-09",
+      "weekday": "월",
+      "price": 5981,
+      "headCount": 1436
+    },
+    {
+      "date": "2025-06-10",
+      "weekday": "화",
+      "price": 6062,
+      "headCount": 1632
+    },
+    {
+      "date": "2025-06-11",
+      "weekday": "수",
+      "price": 6126,
+      "headCount": 1613
+    },
+    {
+      "date": "2025-06-12",
+      "weekday": "목",
+      "price": 6099,
+      "headCount": 1467
+    },
+    {
+      "date": "2025-06-13",
+      "weekday": "금",
+      "price": 6034,
+      "headCount": 768
+    },
+    {
+      "date": "2025-06-16",
+      "weekday": "월",
+      "price": 6159,
+      "headCount": 1726
+    },
+    {
+      "date": "2025-06-17",
+      "weekday": "화",
+      "price": 6237,
+      "headCount": 1438
+    },
+    {
+      "date": "2025-06-18",
+      "weekday": "수",
+      "price": 6244,
+      "headCount": 1451
+    },
+    {
+      "date": "2025-06-19",
+      "weekday": "목",
+      "price": 6234,
+      "headCount": 1460
+    },
+    {
+      "date": "2025-06-20",
+      "weekday": "금",
+      "price": 6183,
+      "headCount": 771
+    },
+    {
+      "date": "2025-06-23",
+      "weekday": "월",
+      "price": 6161,
+      "headCount": 1692
+    },
+    {
+      "date": "2025-06-24",
+      "weekday": "화",
+      "price": 6257,
+      "headCount": 1508
+    },
+    {
+      "date": "2025-06-25",
+      "weekday": "수",
+      "price": 6218,
+      "headCount": 1483
+    },
+    {
+      "date": "2025-06-26",
+      "weekday": "목",
+      "price": 6128,
+      "headCount": 1406
+    },
+    {
+      "date": "2025-06-27",
+      "weekday": "금",
+      "price": 5965,
+      "headCount": 796
+    },
+    {
+      "date": "2025-06-30",
+      "weekday": "월",
+      "price": 6151,
+      "headCount": 1603
+    },
+    {
+      "date": "2025-07-01",
+      "weekday": "화",
+      "price": 6228,
+      "headCount": 1500
+    },
+    {
+      "date": "2025-07-02",
+      "weekday": "수",
+      "price": 6172,
+      "headCount": 1477
+    },
+    {
+      "date": "2025-07-03",
+      "weekday": "목",
+      "price": 6219,
+      "headCount": 1216
+    },
+    {
+      "date": "2025-07-04",
+      "weekday": "금",
+      "price": 6283,
+      "headCount": 665
+    },
+    {
+      "date": "2025-07-07",
+      "weekday": "월",
+      "price": 6367,
+      "headCount": 1647
+    },
+    {
+      "date": "2025-07-08",
+      "weekday": "화",
+      "price": 6418,
+      "headCount": 1502
+    },
+    {
+      "date": "2025-07-09",
+      "weekday": "수",
+      "price": 6397,
+      "headCount": 1349
+    },
+    {
+      "date": "2025-07-10",
+      "weekday": "목",
+      "price": 6309,
+      "headCount": 1413
+    },
+    {
+      "date": "2025-07-11",
+      "weekday": "금",
+      "price": 6281,
+      "headCount": 588
+    },
+    {
+      "date": "2025-07-14",
+      "weekday": "월",
+      "price": 6498,
+      "headCount": 1582
+    },
+    {
+      "date": "2025-07-15",
+      "weekday": "화",
+      "price": 6648,
+      "headCount": 1594
+    },
+    {
+      "date": "2025-07-16",
+      "weekday": "수",
+      "price": 6381,
+      "headCount": 1793
+    },
+    {
+      "date": "2025-07-17",
+      "weekday": "목",
+      "price": 6192,
+      "headCount": 1528
+    },
+    {
+      "date": "2025-07-18",
+      "weekday": "금",
+      "price": 6148,
+      "headCount": 622
+    },
+    {
+      "date": "2025-07-21",
+      "weekday": "월",
+      "price": 6371,
+      "headCount": 2059
+    },
+    {
+      "date": "2025-07-22",
+      "weekday": "화",
+      "price": 6254,
+      "headCount": 1717
+    },
+    {
+      "date": "2025-07-23",
+      "weekday": "수",
+      "price": 6229,
+      "headCount": 1394
+    },
+    {
+      "date": "2025-07-24",
+      "weekday": "목",
+      "price": 6376,
+      "headCount": 1110
+    },
+    {
+      "date": "2025-07-25",
+      "weekday": "금",
+      "price": 6223,
+      "headCount": 707
+    },
+    {
+      "date": "2025-07-28",
+      "weekday": "월",
+      "price": 6477,
+      "headCount": 1370
+    },
+    {
+      "date": "2025-07-29",
+      "weekday": "화",
+      "price": 6550,
+      "headCount": 1984
+    },
+    {
+      "date": "2025-07-30",
+      "weekday": "수",
+      "price": 6441,
+      "headCount": 1777
+    },
+    {
+      "date": "2025-07-31",
+      "weekday": "목",
+      "price": 6563,
+      "headCount": 1147
+    },
+    {
+      "date": "2025-08-01",
+      "weekday": "금",
+      "price": 6482,
+      "headCount": 631
+    },
+    {
+      "date": "2025-08-04",
+      "weekday": "월",
+      "price": 6625,
+      "headCount": 1935
+    },
+    {
+      "date": "2025-08-05",
+      "weekday": "화",
+      "price": 6665,
+      "headCount": 1791
+    },
+    {
+      "date": "2025-08-06",
+      "weekday": "수",
+      "price": 6692,
+      "headCount": 1681
+    },
+    {
+      "date": "2025-08-07",
+      "weekday": "목",
+      "price": 6614,
+      "headCount": 1965
+    },
+    {
+      "date": "2025-08-08",
+      "weekday": "금",
+      "price": 6259,
+      "headCount": 335
+    },
+    {
+      "date": "2025-08-11",
+      "weekday": "월",
+      "price": 6792,
+      "headCount": 1980
+    },
+    {
+      "date": "2025-08-12",
+      "weekday": "화",
+      "price": 6842,
+      "headCount": 1791
+    },
+    {
+      "date": "2025-08-13",
+      "weekday": "수",
+      "price": 6684,
+      "headCount": 1837
+    },
+    {
+      "date": "2025-08-14",
+      "weekday": "목",
+      "price": 6195,
+      "headCount": 1745
+    },
+    {
+      "date": "2025-08-18",
+      "weekday": "월",
+      "price": 6533,
+      "headCount": 1929
+    },
+    {
+      "date": "2025-08-19",
+      "weekday": "화",
+      "price": 6545,
+      "headCount": 1787
+    },
+    {
+      "date": "2025-08-20",
+      "weekday": "수",
+      "price": 6708,
+      "headCount": 1832
+    },
+    {
+      "date": "2025-08-21",
+      "weekday": "목",
+      "price": 6654,
+      "headCount": 1742
+    },
+    {
+      "date": "2025-08-22",
+      "weekday": "금",
+      "price": 6303,
+      "headCount": 284
+    },
+    {
+      "date": "2025-08-25",
+      "weekday": "월",
+      "price": 6680,
+      "headCount": 1918
+    },
+    {
+      "date": "2025-08-26",
+      "weekday": "화",
+      "price": 6642,
+      "headCount": 2045
+    },
+    {
+      "date": "2025-08-27",
+      "weekday": "수",
+      "price": 6493,
+      "headCount": 1796
+    },
+    {
+      "date": "2025-08-28",
+      "weekday": "목",
+      "price": 6435,
+      "headCount": 1471
+    },
+    {
+      "date": "2025-08-29",
+      "weekday": "금",
+      "price": 6401,
+      "headCount": 852
+    },
+    {
+      "date": "2025-09-01",
+      "weekday": "월",
+      "price": 6602,
+      "headCount": 2266
+    },
+    {
+      "date": "2025-09-02",
+      "weekday": "화",
+      "price": 6548,
+      "headCount": 1797
+    },
+    {
+      "date": "2025-09-03",
+      "weekday": "수",
+      "price": 6500,
+      "headCount": 1619
+    },
+    {
+      "date": "2025-09-04",
+      "weekday": "목",
+      "price": 6330,
+      "headCount": 1592
+    },
+    {
+      "date": "2025-09-05",
+      "weekday": "금",
+      "price": 6206,
+      "headCount": 840
+    },
+    {
+      "date": "2025-09-08",
+      "weekday": "월",
+      "price": 6596,
+      "headCount": 1882
+    },
+    {
+      "date": "2025-09-09",
+      "weekday": "화",
+      "price": 6576,
+      "headCount": 1712
+    },
+    {
+      "date": "2025-09-10",
+      "weekday": "수",
+      "price": 6543,
+      "headCount": 1554
+    },
+    {
+      "date": "2025-09-11",
+      "weekday": "목",
+      "price": 6521,
+      "headCount": 1416
+    },
+    {
+      "date": "2025-09-12",
+      "weekday": "금",
+      "price": 6604,
+      "headCount": 845
+    },
+    {
+      "date": "2025-09-15",
+      "weekday": "월",
+      "price": 6632,
+      "headCount": 2009
+    },
+    {
+      "date": "2025-09-16",
+      "weekday": "화",
+      "price": 6582,
+      "headCount": 1824
+    },
+    {
+      "date": "2025-09-17",
+      "weekday": "수",
+      "price": 6550,
+      "headCount": 1723
+    },
+    {
+      "date": "2025-09-18",
+      "weekday": "목",
+      "price": 6318,
+      "headCount": 1628
+    },
+    {
+      "date": "2025-09-19",
+      "weekday": "금",
+      "price": 6501,
+      "headCount": 1014
+    },
+    {
+      "date": "2025-09-22",
+      "weekday": "월",
+      "price": 6557,
+      "headCount": 2224
+    },
+    {
+      "date": "2025-09-23",
+      "weekday": "화",
+      "price": 6619,
+      "headCount": 2037
+    },
+    {
+      "date": "2025-09-24",
+      "weekday": "수",
+      "price": 6507,
+      "headCount": 2056
+    },
+    {
+      "date": "2025-09-25",
+      "weekday": "목",
+      "price": 6585,
+      "headCount": 1985
+    },
+    {
+      "date": "2025-09-26",
+      "weekday": "금",
+      "price": 6313,
+      "headCount": 1503
+    },
+    {
+      "date": "2025-09-29",
+      "weekday": "월",
+      "price": 6504,
+      "headCount": 2489
+    },
+    {
+      "date": "2025-09-30",
+      "weekday": "화",
+      "price": 6135,
+      "headCount": 2222
+    },
+    {
+      "date": "2025-10-01",
+      "weekday": "수",
+      "price": 5623,
+      "headCount": 1995
+    },
+    {
+      "date": "2025-10-02",
+      "weekday": "목",
+      "price": 5343,
+      "headCount": 900
+    },
+    {
+      "date": "2025-10-03",
+      "weekday": "금",
+      "price": 2399,
+      "headCount": 7
+    },
+    {
+      "date": "2025-10-09",
+      "weekday": "목",
+      "price": 5912,
+      "headCount": 991
+    },
+    {
+      "date": "2025-10-10",
+      "weekday": "금",
+      "price": 5860,
+      "headCount": 1289
+    },
+    {
+      "date": "2025-10-13",
+      "weekday": "월",
+      "price": 6049,
+      "headCount": 1868
+    },
+    {
+      "date": "2025-10-14",
+      "weekday": "화",
+      "price": 6019,
+      "headCount": 2157
+    },
+    {
+      "date": "2025-10-15",
+      "weekday": "수",
+      "price": 6068,
+      "headCount": 1838
+    },
+    {
+      "date": "2025-10-16",
+      "weekday": "목",
+      "price": 5780,
+      "headCount": 1848
+    },
+    {
+      "date": "2025-10-17",
+      "weekday": "금",
+      "price": 5816,
+      "headCount": 1104
+    },
+    {
+      "date": "2025-10-20",
+      "weekday": "월",
+      "price": 6020,
+      "headCount": 1963
+    },
+    {
+      "date": "2025-10-21",
+      "weekday": "화",
+      "price": 5934,
+      "headCount": 1966
+    },
+    {
+      "date": "2025-10-22",
+      "weekday": "수",
+      "price": 5948,
+      "headCount": 1569
+    },
+    {
+      "date": "2025-10-23",
+      "weekday": "목",
+      "price": 5804,
+      "headCount": 1606
+    },
+    {
+      "date": "2025-10-24",
+      "weekday": "금",
+      "price": 5760,
+      "headCount": 925
+    },
+    {
+      "date": "2025-10-27",
+      "weekday": "월",
+      "price": 5797,
+      "headCount": 1977
+    },
+    {
+      "date": "2025-10-28",
+      "weekday": "화",
+      "price": 5799,
+      "headCount": 1800
+    },
+    {
+      "date": "2025-10-29",
+      "weekday": "수",
+      "price": 5772,
+      "headCount": 1664
+    },
+    {
+      "date": "2025-10-30",
+      "weekday": "목",
+      "price": 5837,
+      "headCount": 1520
+    },
+    {
+      "date": "2025-10-31",
+      "weekday": "금",
+      "price": 5563,
+      "headCount": 902
+    },
+    {
+      "date": "2025-11-03",
+      "weekday": "월",
+      "price": 5706,
+      "headCount": 1940
+    },
+    {
+      "date": "2025-11-04",
+      "weekday": "화",
+      "price": 5739,
+      "headCount": 1775
+    },
+    {
+      "date": "2025-11-05",
+      "weekday": "수",
+      "price": 5691,
+      "headCount": 1773
+    },
+    {
+      "date": "2025-11-06",
+      "weekday": "목",
+      "price": 5689,
+      "headCount": 1636
+    },
+    {
+      "date": "2025-11-07",
+      "weekday": "금",
+      "price": 5453,
+      "headCount": 1102
+    },
+    {
+      "date": "2025-11-10",
+      "weekday": "월",
+      "price": 5518,
+      "headCount": 1962
+    },
+    {
+      "date": "2025-11-11",
+      "weekday": "화",
+      "price": 5606,
+      "headCount": 1887
+    },
+    {
+      "date": "2025-11-12",
+      "weekday": "수",
+      "price": 5600,
+      "headCount": 1789
+    },
+    {
+      "date": "2025-11-13",
+      "weekday": "목",
+      "price": 5507,
+      "headCount": 1689
+    },
+    {
+      "date": "2025-11-14",
+      "weekday": "금",
+      "price": 5390,
+      "headCount": 944
+    },
+    {
+      "date": "2025-11-17",
+      "weekday": "월",
+      "price": 5587,
+      "headCount": 1835
+    },
+    {
+      "date": "2025-11-18",
+      "weekday": "화",
+      "price": 5611,
+      "headCount": 1907
+    },
+    {
+      "date": "2025-11-19",
+      "weekday": "수",
+      "price": 5699,
+      "headCount": 1641
+    },
+    {
+      "date": "2025-11-20",
+      "weekday": "목",
+      "price": 5535,
+      "headCount": 1858
+    },
+    {
+      "date": "2025-11-21",
+      "weekday": "금",
+      "price": 5419,
+      "headCount": 879
+    },
+    {
+      "date": "2025-11-24",
+      "weekday": "월",
+      "price": 5585,
+      "headCount": 1869
+    },
+    {
+      "date": "2025-11-25",
+      "weekday": "화",
+      "price": 6027,
+      "headCount": 2274
+    },
+    {
+      "date": "2025-11-26",
+      "weekday": "수",
+      "price": 6411,
+      "headCount": 131
+    },
+    {
+      "date": "2025-11-27",
+      "weekday": "목",
+      "price": 5977,
+      "headCount": 1866
+    },
+    {
+      "date": "2025-11-28",
+      "weekday": "금",
+      "price": 5674,
+      "headCount": 1222
+    },
+    {
+      "date": "2025-12-01",
+      "weekday": "월",
+      "price": 5827,
+      "headCount": 1916
+    },
+    {
+      "date": "2025-12-02",
+      "weekday": "화",
+      "price": 5877,
+      "headCount": 1838
+    },
+    {
+      "date": "2025-12-03",
+      "weekday": "수",
+      "price": 5881,
+      "headCount": 1851
+    },
+    {
+      "date": "2025-12-04",
+      "weekday": "목",
+      "price": 5814,
+      "headCount": 1852
+    },
+    {
+      "date": "2025-12-05",
+      "weekday": "금",
+      "price": 5740,
+      "headCount": 983
+    },
+    {
+      "date": "2025-12-08",
+      "weekday": "월",
+      "price": 5928,
+      "headCount": 1855
+    },
+    {
+      "date": "2025-12-09",
+      "weekday": "화",
+      "price": 5866,
+      "headCount": 1828
+    },
+    {
+      "date": "2025-12-10",
+      "weekday": "수",
+      "price": 5791,
+      "headCount": 1710
+    },
+    {
+      "date": "2025-12-11",
+      "weekday": "목",
+      "price": 5806,
+      "headCount": 1732
+    },
+    {
+      "date": "2025-12-12",
+      "weekday": "금",
+      "price": 5667,
+      "headCount": 928
+    },
+    {
+      "date": "2025-12-15",
+      "weekday": "월",
+      "price": 5653,
+      "headCount": 1956
+    },
+    {
+      "date": "2025-12-16",
+      "weekday": "화",
+      "price": 5744,
+      "headCount": 1921
+    },
+    {
+      "date": "2025-12-17",
+      "weekday": "수",
+      "price": 5743,
+      "headCount": 1755
+    },
+    {
+      "date": "2025-12-18",
+      "weekday": "목",
+      "price": 5623,
+      "headCount": 1546
+    },
+    {
+      "date": "2025-12-19",
+      "weekday": "금",
+      "price": 5554,
+      "headCount": 904
+    },
+    {
+      "date": "2025-12-22",
+      "weekday": "월",
+      "price": 5548,
+      "headCount": 2242
+    },
+    {
+      "date": "2025-12-23",
+      "weekday": "화",
+      "price": 5489,
+      "headCount": 2290
+    },
+    {
+      "date": "2025-12-24",
+      "weekday": "수",
+      "price": 5301,
+      "headCount": 2140
+    },
+    {
+      "date": "2025-12-25",
+      "weekday": "목",
+      "price": 5167,
+      "headCount": 1053
+    },
+    {
+      "date": "2025-12-26",
+      "weekday": "금",
+      "price": 4909,
+      "headCount": 137
+    },
+    {
+      "date": "2025-12-29",
+      "weekday": "월",
+      "price": 5351,
+      "headCount": 2115
+    },
+    {
+      "date": "2025-12-30",
+      "weekday": "화",
+      "price": 5441,
+      "headCount": 1915
+    },
+    {
+      "date": "2025-12-31",
+      "weekday": "수",
+      "price": 5357,
+      "headCount": 1941
+    },
+    {
+      "date": "2026-01-02",
+      "weekday": "금",
+      "price": 5148,
+      "headCount": 1062
+    },
+    {
+      "date": "2026-01-05",
+      "weekday": "월",
+      "price": 5352,
+      "headCount": 1842
+    },
+    {
+      "date": "2026-01-06",
+      "weekday": "화",
+      "price": 5290,
+      "headCount": 2000
+    },
+    {
+      "date": "2026-01-07",
+      "weekday": "수",
+      "price": 5203,
+      "headCount": 1774
+    },
+    {
+      "date": "2026-01-08",
+      "weekday": "목",
+      "price": 5183,
+      "headCount": 1559
+    },
+    {
+      "date": "2026-01-09",
+      "weekday": "금",
+      "price": 5093,
+      "headCount": 1040
+    },
+    {
+      "date": "2026-01-12",
+      "weekday": "월",
+      "price": 5164,
+      "headCount": 1888
+    },
+    {
+      "date": "2026-01-13",
+      "weekday": "화",
+      "price": 5159,
+      "headCount": 1843
+    },
+    {
+      "date": "2026-01-14",
+      "weekday": "수",
+      "price": 5096,
+      "headCount": 1616
+    },
+    {
+      "date": "2026-01-15",
+      "weekday": "목",
+      "price": 5038,
+      "headCount": 1568
+    },
+    {
+      "date": "2026-01-16",
+      "weekday": "금",
+      "price": 4958,
+      "headCount": 1093
+    },
+    {
+      "date": "2026-01-19",
+      "weekday": "월",
+      "price": 5178,
+      "headCount": 1833
+    },
+    {
+      "date": "2026-01-20",
+      "weekday": "화",
+      "price": 5085,
+      "headCount": 1873
+    },
+    {
+      "date": "2026-01-21",
+      "weekday": "수",
+      "price": 5133,
+      "headCount": 1647
+    },
+    {
+      "date": "2026-01-22",
+      "weekday": "목",
+      "price": 4967,
+      "headCount": 1535
+    },
+    {
+      "date": "2026-01-23",
+      "weekday": "금",
+      "price": 5082,
+      "headCount": 953
+    },
+    {
+      "date": "2026-01-26",
+      "weekday": "월",
+      "price": 5238,
+      "headCount": 1834
+    },
+    {
+      "date": "2026-01-27",
+      "weekday": "화",
+      "price": 5660,
+      "headCount": 1655
+    },
+    {
+      "date": "2026-01-28",
+      "weekday": "수",
+      "price": 4915,
+      "headCount": 7
+    },
+    {
+      "date": "2026-01-29",
+      "weekday": "목",
+      "price": 5573,
+      "headCount": 1916
+    },
+    {
+      "date": "2026-01-30",
+      "weekday": "금",
+      "price": 5249,
+      "headCount": 1379
+    },
+    {
+      "date": "2026-02-02",
+      "weekday": "월",
+      "price": 5239,
+      "headCount": 1988
+    },
+    {
+      "date": "2026-02-03",
+      "weekday": "화",
+      "price": 5343,
+      "headCount": 1792
+    },
+    {
+      "date": "2026-02-04",
+      "weekday": "수",
+      "price": 5600,
+      "headCount": 884
+    },
+    {
+      "date": "2026-02-05",
+      "weekday": "목",
+      "price": 5977,
+      "headCount": 1879
+    },
+    {
+      "date": "2026-02-06",
+      "weekday": "금",
+      "price": 5490,
+      "headCount": 1215
+    },
+    {
+      "date": "2026-02-09",
+      "weekday": "월",
+      "price": 5254,
+      "headCount": 2390
+    },
+    {
+      "date": "2026-02-10",
+      "weekday": "화",
+      "price": 5336,
+      "headCount": 2179
+    },
+    {
+      "date": "2026-02-11",
+      "weekday": "수",
+      "price": 5139,
+      "headCount": 1957
+    },
+    {
+      "date": "2026-02-12",
+      "weekday": "목",
+      "price": 4949,
+      "headCount": 2017
+    },
+    {
+      "date": "2026-02-13",
+      "weekday": "금",
+      "price": 4559,
+      "headCount": 1008
+    },
+    {
+      "date": "2026-02-19",
+      "weekday": "목",
+      "price": 4913,
+      "headCount": 533
+    },
+    {
+      "date": "2026-02-20",
+      "weekday": "금",
+      "price": 4948,
+      "headCount": 175
+    },
+    {
+      "date": "2026-02-23",
+      "weekday": "월",
+      "price": 5322,
+      "headCount": 1749
+    },
+    {
+      "date": "2026-02-24",
+      "weekday": "화",
+      "price": 5498,
+      "headCount": 1572
+    },
+    {
+      "date": "2026-02-25",
+      "weekday": "수",
+      "price": 5336,
+      "headCount": 1811
+    },
+    {
+      "date": "2026-02-26",
+      "weekday": "목",
+      "price": 5319,
+      "headCount": 1620
+    },
+    {
+      "date": "2026-02-27",
+      "weekday": "금",
+      "price": 5092,
+      "headCount": 1218
+    },
+    {
+      "date": "2026-03-02",
+      "weekday": "월",
+      "price": 5167,
+      "headCount": 1744
+    },
+    {
+      "date": "2026-03-03",
+      "weekday": "화",
+      "price": 5255,
+      "headCount": 2070
+    },
+    {
+      "date": "2026-03-04",
+      "weekday": "수",
+      "price": 5270,
+      "headCount": 1974
+    },
+    {
+      "date": "2026-03-05",
+      "weekday": "목",
+      "price": 5262,
+      "headCount": 1980
+    },
+    {
+      "date": "2026-03-06",
+      "weekday": "금",
+      "price": 5101,
+      "headCount": 107
+    },
+    {
+      "date": "2026-03-09",
+      "weekday": "월",
+      "price": 5125,
+      "headCount": 1826
+    },
+    {
+      "date": "2026-03-10",
+      "weekday": "화",
+      "price": 5211,
+      "headCount": 2031
+    },
+    {
+      "date": "2026-03-11",
+      "weekday": "수",
+      "price": 5180,
+      "headCount": 1725
+    },
+    {
+      "date": "2026-03-12",
+      "weekday": "목",
+      "price": 5073,
+      "headCount": 2011
+    },
+    {
+      "date": "2026-03-13",
+      "weekday": "금",
+      "price": 4997,
+      "headCount": 943
+    },
+    {
+      "date": "2026-03-16",
+      "weekday": "월",
+      "price": 5055,
+      "headCount": 1827
+    },
+    {
+      "date": "2026-03-17",
+      "weekday": "화",
+      "price": 5511,
+      "headCount": 1561
+    },
+    {
+      "date": "2026-03-18",
+      "weekday": "수",
+      "price": 5264,
+      "headCount": 797
+    },
+    {
+      "date": "2026-03-19",
+      "weekday": "목",
+      "price": 5580,
+      "headCount": 1303
+    },
+    {
+      "date": "2026-03-20",
+      "weekday": "금",
+      "price": 5187,
+      "headCount": 1261
+    },
+    {
+      "date": "2026-03-23",
+      "weekday": "월",
+      "price": 5178,
+      "headCount": 1906
+    },
+    {
+      "date": "2026-03-24",
+      "weekday": "화",
+      "price": 5245,
+      "headCount": 1963
+    },
+    {
+      "date": "2026-03-25",
+      "weekday": "수",
+      "price": 5262,
+      "headCount": 1656
+    },
+    {
+      "date": "2026-03-26",
+      "weekday": "목",
+      "price": 5242,
+      "headCount": 1548
+    },
+    {
+      "date": "2026-03-27",
+      "weekday": "금",
+      "price": 5115,
+      "headCount": 942
+    },
+    {
+      "date": "2026-03-30",
+      "weekday": "월",
+      "price": 5284,
+      "headCount": 1641
+    },
+    {
+      "date": "2026-03-31",
+      "weekday": "화",
+      "price": 5358,
+      "headCount": 1641
+    },
+    {
+      "date": "2026-04-01",
+      "weekday": "수",
+      "price": 5458,
+      "headCount": 1514
+    },
+    {
+      "date": "2026-04-02",
+      "weekday": "목",
+      "price": 5488,
+      "headCount": 1577
+    },
+    {
+      "date": "2026-04-03",
+      "weekday": "금",
+      "price": 5288,
+      "headCount": 784
+    },
+    {
+      "date": "2026-04-06",
+      "weekday": "월",
+      "price": 5614,
+      "headCount": 1400
+    },
+    {
+      "date": "2026-04-07",
+      "weekday": "화",
+      "price": 5752,
+      "headCount": 1566
+    },
+    {
+      "date": "2026-04-08",
+      "weekday": "수",
+      "price": 5891,
+      "headCount": 1409
+    },
+    {
+      "date": "2026-04-09",
+      "weekday": "목",
+      "price": 5918,
+      "headCount": 1308
+    },
+    {
+      "date": "2026-04-10",
+      "weekday": "금",
+      "price": 5860,
+      "headCount": 674
+    },
+    {
+      "date": "2026-04-13",
+      "weekday": "월",
+      "price": 6185,
+      "headCount": 1390
+    },
+    {
+      "date": "2026-04-14",
+      "weekday": "화",
+      "price": 6334,
+      "headCount": 1410
+    },
+    {
+      "date": "2026-04-15",
+      "weekday": "수",
+      "price": 6404,
+      "headCount": 1316
+    },
+    {
+      "date": "2026-04-16",
+      "weekday": "목",
+      "price": 6480,
+      "headCount": 1290
+    },
+    {
+      "date": "2026-04-17",
+      "weekday": "금",
+      "price": 6177,
+      "headCount": 701
+    },
+    {
+      "date": "2026-04-20",
+      "weekday": "월",
+      "price": 6619,
+      "headCount": 1333
+    },
+    {
+      "date": "2026-04-21",
+      "weekday": "화",
+      "price": 6584,
+      "headCount": 1699
+    },
+    {
+      "date": "2026-04-22",
+      "weekday": "수",
+      "price": 6498,
+      "headCount": 1511
+    },
+    {
+      "date": "2026-04-23",
+      "weekday": "목",
+      "price": 6372,
+      "headCount": 1448
+    },
+    {
+      "date": "2026-04-24",
+      "weekday": "금",
+      "price": 6322,
+      "headCount": 831
+    },
+    {
+      "date": "2026-04-27",
+      "weekday": "월",
+      "price": 6587,
+      "headCount": 1643
+    },
+    {
+      "date": "2026-04-28",
+      "weekday": "화",
+      "price": 6628,
+      "headCount": 1832
+    },
+    {
+      "date": "2026-04-29",
+      "weekday": "수",
+      "price": 6500,
+      "headCount": 1754
+    },
+    {
+      "date": "2026-04-30",
+      "weekday": "목",
+      "price": 6214,
+      "headCount": 1517
+    },
+    {
+      "date": "2026-05-04",
+      "weekday": "월",
+      "price": 6341,
+      "headCount": 2057
+    },
+    {
+      "date": "2026-05-05",
+      "weekday": "화",
+      "price": 6351,
+      "headCount": 1584
+    },
+    {
+      "date": "2026-05-06",
+      "weekday": "수",
+      "price": 6419,
+      "headCount": 2003
+    },
+    {
+      "date": "2026-05-07",
+      "weekday": "목",
+      "price": 6278,
+      "headCount": 1605
+    },
+    {
+      "date": "2026-05-08",
+      "weekday": "금",
+      "price": 5618,
+      "headCount": 115
+    },
+    {
+      "date": "2026-05-11",
+      "weekday": "월",
+      "price": 6450,
+      "headCount": 1592
+    },
+    {
+      "date": "2026-05-12",
+      "weekday": "화",
+      "price": 6463,
+      "headCount": 1561
+    },
+    {
+      "date": "2026-05-13",
+      "weekday": "수",
+      "price": 6404,
+      "headCount": 1710
+    },
+    {
+      "date": "2026-05-14",
+      "weekday": "목",
+      "price": 6480,
+      "headCount": 1573
+    },
+    {
+      "date": "2026-05-15",
+      "weekday": "금",
+      "price": 6366,
+      "headCount": 606
+    },
+    {
+      "date": "2026-05-18",
+      "weekday": "월",
+      "price": 6582,
+      "headCount": 1707
+    },
+    {
+      "date": "2026-05-19",
+      "weekday": "화",
+      "price": 6541,
+      "headCount": 1692
+    },
+    {
+      "date": "2026-05-20",
+      "weekday": "수",
+      "price": 6451,
+      "headCount": 1546
+    },
+    {
+      "date": "2026-05-21",
+      "weekday": "목",
+      "price": 6457,
+      "headCount": 1713
+    },
+    {
+      "date": "2026-05-22",
+      "weekday": "금",
+      "price": 6323,
+      "headCount": 958
+    },
+    {
+      "date": "2026-05-25",
+      "weekday": "월",
+      "price": 6470,
+      "headCount": 1463
+    },
+    {
+      "date": "2026-05-26",
+      "weekday": "화",
+      "price": 6401,
+      "headCount": 2011
+    },
+    {
+      "date": "2026-05-27",
+      "weekday": "수",
+      "price": 6221,
+      "headCount": 1853
+    },
+    {
+      "date": "2026-05-28",
+      "weekday": "목",
+      "price": 6104,
+      "headCount": 1906
+    },
+    {
+      "date": "2026-05-29",
+      "weekday": "금",
+      "price": 5838,
+      "headCount": 160
+    },
+    {
+      "date": "2026-06-01",
+      "weekday": "월",
+      "price": 6298,
+      "headCount": 2038
+    },
+    {
+      "date": "2026-06-02",
+      "weekday": "화",
+      "price": 6369,
+      "headCount": 2040
+    },
+    {
+      "date": "2026-06-04",
+      "weekday": "목",
+      "price": 6507,
+      "headCount": 1869
+    },
+    {
+      "date": "2026-06-05",
+      "weekday": "금",
+      "price": 6250,
+      "headCount": 854
+    },
+    {
+      "date": "2026-06-08",
+      "weekday": "월",
+      "price": 6424,
+      "headCount": 1730
+    },
+    {
+      "date": "2026-06-09",
+      "weekday": "화",
+      "price": 6477,
+      "headCount": 1565
+    },
+    {
+      "date": "2026-06-10",
+      "weekday": "수",
+      "price": 6537,
+      "headCount": 1404
+    },
+    {
+      "date": "2026-06-11",
+      "weekday": "목",
+      "price": 6535,
+      "headCount": 1619
+    },
+    {
+      "date": "2026-06-12",
+      "weekday": "금",
+      "price": 6467,
+      "headCount": 763
+    },
+    {
+      "date": "2026-06-15",
+      "weekday": "월",
+      "price": 6620,
+      "headCount": 1531
+    },
+    {
+      "date": "2026-06-16",
+      "weekday": "화",
+      "price": 6588,
+      "headCount": 1763
+    },
+    {
+      "date": "2026-06-17",
+      "weekday": "수",
+      "price": 6435,
+      "headCount": 1898
+    },
+    {
+      "date": "2026-06-18",
+      "weekday": "목",
+      "price": 6318,
+      "headCount": 1703
+    },
+    {
+      "date": "2026-06-19",
+      "weekday": "금",
+      "price": 6207,
+      "headCount": 727
+    },
+    {
+      "date": "2026-06-22",
+      "weekday": "월",
+      "price": 6194,
+      "headCount": 2105
+    },
+    {
+      "date": "2026-06-23",
+      "weekday": "화",
+      "price": 6246,
+      "headCount": 1893
+    },
+    {
+      "date": "2026-06-24",
+      "weekday": "수",
+      "price": 6076,
+      "headCount": 1933
+    },
+    {
+      "date": "2026-06-25",
+      "weekday": "목",
+      "price": 6119,
+      "headCount": 1628
+    },
+    {
+      "date": "2026-06-26",
+      "weekday": "금",
+      "price": 6027,
+      "headCount": 752
+    },
+    {
+      "date": "2026-06-29",
+      "weekday": "월",
+      "price": 6180,
+      "headCount": 1854
+    },
+    {
+      "date": "2026-06-30",
+      "weekday": "화",
+      "price": 6223,
+      "headCount": 1835
+    },
+    {
+      "date": "2026-07-01",
+      "weekday": "수",
+      "price": 6209,
+      "headCount": 1987
+    },
+    {
+      "date": "2026-07-02",
+      "weekday": "목",
+      "price": 6155,
+      "headCount": 1832
+    },
+    {
+      "date": "2026-07-03",
+      "weekday": "금",
+      "price": 6123,
+      "headCount": 675
+    },
+    {
+      "date": "2026-07-06",
+      "weekday": "월",
+      "price": 6406,
+      "headCount": 1580
+    },
+    {
+      "date": "2026-07-07",
+      "weekday": "화",
+      "price": 6365,
+      "headCount": 1715
+    },
+    {
+      "date": "2026-07-08",
+      "weekday": "수",
+      "price": 6434,
+      "headCount": 1732
+    },
+    {
+      "date": "2026-07-09",
+      "weekday": "목",
+      "price": 6337,
+      "headCount": 1688
+    },
+    {
+      "date": "2026-07-10",
+      "weekday": "금",
+      "price": 6284,
+      "headCount": 535
+    },
+    {
+      "date": "2026-07-13",
+      "weekday": "월",
+      "price": 6448,
+      "headCount": 1794
+    },
+    {
+      "date": "2026-07-14",
+      "weekday": "화",
+      "price": 6395,
+      "headCount": 2045
+    },
+    {
+      "date": "2026-07-15",
+      "weekday": "수",
+      "price": 6250,
+      "headCount": 1749
+    },
+    {
+      "date": "2026-07-16",
+      "weekday": "목",
+      "price": 5951,
+      "headCount": 1718
+    },
+    {
+      "date": "2026-07-20",
+      "weekday": "월",
+      "price": 6311,
+      "headCount": 1600
+    },
+    {
+      "date": "2026-07-21",
+      "weekday": "화",
+      "price": 6157,
+      "headCount": 2009
+    },
+    {
+      "date": "2026-07-22",
+      "weekday": "수",
+      "price": 6203,
+      "headCount": 1827
+    },
+    {
+      "date": "2026-07-23",
+      "weekday": "목",
+      "price": 6175,
+      "headCount": 1842
+    },
+    {
+      "date": "2026-07-24",
+      "weekday": "금",
+      "price": 6030,
+      "headCount": 669
+    },
+    {
+      "date": "2026-07-27",
+      "weekday": "월",
+      "price": 6178,
+      "headCount": 1873
+    },
+    {
+      "date": "2026-07-28",
+      "weekday": "화",
+      "price": 6164,
+      "headCount": 1890
+    },
+    {
+      "date": "2026-07-29",
+      "weekday": "수",
+      "price": 6120,
+      "headCount": 1721
+    },
+    {
+      "date": "2026-07-30",
+      "weekday": "목",
+      "price": 6163,
+      "headCount": 1376
+    },
+    {
+      "date": "2026-07-31",
+      "weekday": "금",
+      "price": 5936,
+      "headCount": 518
+    },
+    {
+      "date": "2026-08-03",
+      "weekday": "월",
+      "price": 6292,
+      "headCount": 1274
+    },
+    {
+      "date": "2026-08-04",
+      "weekday": "화",
+      "price": 6389,
+      "headCount": 1959
+    },
+    {
+      "date": "2026-08-05",
+      "weekday": "수",
+      "price": 6298,
+      "headCount": 1902
+    },
+    {
+      "date": "2026-08-06",
+      "weekday": "목",
+      "price": 6333,
+      "headCount": 1860
+    },
+    {
+      "date": "2026-08-07",
+      "weekday": "금",
+      "price": 6204,
+      "headCount": 770
+    },
+    {
+      "date": "2026-08-10",
+      "weekday": "월",
+      "price": 6354,
+      "headCount": 2031
+    },
+    {
+      "date": "2026-08-11",
+      "weekday": "화",
+      "price": 6312,
+      "headCount": 1991
+    },
+    {
+      "date": "2026-08-12",
+      "weekday": "수",
+      "price": 6396,
+      "headCount": 1802
+    },
+    {
+      "date": "2026-08-13",
+      "weekday": "목",
+      "price": 6253,
+      "headCount": 1884
+    },
+    {
+      "date": "2026-08-14",
+      "weekday": "금",
+      "price": 6404,
+      "headCount": 333
+    },
+    {
+      "date": "2026-08-17",
+      "weekday": "월",
+      "price": 6328,
+      "headCount": 1743
+    },
+    {
+      "date": "2026-08-18",
+      "weekday": "화",
+      "price": 6333,
+      "headCount": 1813
+    },
+    {
+      "date": "2026-08-19",
+      "weekday": "수",
+      "price": 6378,
+      "headCount": 1789
+    },
+    {
+      "date": "2026-08-20",
+      "weekday": "목",
+      "price": 6420,
+      "headCount": 1717
+    },
+    {
+      "date": "2026-08-21",
+      "weekday": "금",
+      "price": 6137,
+      "headCount": 461
+    },
+    {
+      "date": "2026-08-24",
+      "weekday": "월",
+      "price": 6453,
+      "headCount": 1643
+    },
+    {
+      "date": "2026-08-25",
+      "weekday": "화",
+      "price": 6491,
+      "headCount": 1828
+    },
+    {
+      "date": "2026-08-26",
+      "weekday": "수",
+      "price": 6578,
+      "headCount": 1572
+    },
+    {
+      "date": "2026-08-27",
+      "weekday": "목",
+      "price": 6543,
+      "headCount": 1713
+    },
+    {
+      "date": "2026-08-28",
+      "weekday": "금",
+      "price": 6744,
+      "headCount": 467
+    },
+    {
+      "date": "2026-08-31",
+      "weekday": "월",
+      "price": 6803,
+      "headCount": 1857
+    },
+    {
+      "date": "2026-09-01",
+      "weekday": "화",
+      "price": 6850,
+      "headCount": 1699
+    },
+    {
+      "date": "2026-09-02",
+      "weekday": "수",
+      "price": 7010,
+      "headCount": 1600
+    },
+    {
+      "date": "2026-09-03",
+      "weekday": "목",
+      "price": 7046,
+      "headCount": 1616
+    },
+    {
+      "date": "2026-09-04",
+      "weekday": "금",
+      "price": 7038,
+      "headCount": 730
+    },
+    {
+      "date": "2026-09-07",
+      "weekday": "월",
+      "price": 7101,
+      "headCount": 2208
+    },
+    {
+      "date": "2026-09-08",
+      "weekday": "화",
+      "price": 7088,
+      "headCount": 2111
+    },
+    {
+      "date": "2026-09-09",
+      "weekday": "수",
+      "price": 7043,
+      "headCount": 1999
+    },
+    {
+      "date": "2026-09-10",
+      "weekday": "목",
+      "price": 7090,
+      "headCount": 1979
+    },
+    {
+      "date": "2026-09-11",
+      "weekday": "금",
+      "price": 6696,
+      "headCount": 1358
+    },
+    {
+      "date": "2026-09-14",
+      "weekday": "월",
+      "price": 6993,
+      "headCount": 2039
+    },
+    {
+      "date": "2026-09-15",
+      "weekday": "화",
+      "price": 7035,
+      "headCount": 2095
+    },
+    {
+      "date": "2026-09-16",
+      "weekday": "수",
+      "price": 6828,
+      "headCount": 2218
+    },
+    {
+      "date": "2026-09-17",
+      "weekday": "목",
+      "price": 6740,
+      "headCount": 2145
+    },
+    {
+      "date": "2026-09-18",
+      "weekday": "금",
+      "price": 6442,
+      "headCount": 1161
+    },
+    {
+      "date": "2026-09-21",
+      "weekday": "월",
+      "price": 6147,
+      "headCount": 2393
+    },
+    {
+      "date": "2026-09-22",
+      "weekday": "화",
+      "price": 6070,
+      "headCount": 1085
+    },
+    {
+      "date": "2026-09-23",
+      "weekday": "수",
+      "price": 5307,
+      "headCount": 424
+    },
+    {
+      "date": "2026-09-28",
+      "weekday": "월",
+      "price": 5912,
+      "headCount": 1714
+    },
+    {
+      "date": "2026-09-29",
+      "weekday": "화",
+      "price": 5861,
+      "headCount": 1798
+    },
+    {
+      "date": "2026-09-30",
+      "weekday": "수",
+      "price": 6065,
+      "headCount": 1617
+    },
+    {
+      "date": "2026-10-01",
+      "weekday": "목",
+      "price": 6027,
+      "headCount": 1305
+    },
+    {
+      "date": "2026-10-02",
+      "weekday": "금",
+      "price": 6057,
+      "headCount": 263
+    },
+    {
+      "date": "2026-10-05",
+      "weekday": "월",
+      "price": 6057,
+      "headCount": 1775
+    },
+    {
+      "date": "2026-10-06",
+      "weekday": "화",
+      "price": 6088,
+      "headCount": 1860
+    },
+    {
+      "date": "2026-10-07",
+      "weekday": "수",
+      "price": 6212,
+      "headCount": 1636
+    },
+    {
+      "date": "2026-10-08",
+      "weekday": "목",
+      "price": 5878,
+      "headCount": 1483
+    },
+    {
+      "date": "2026-10-12",
+      "weekday": "월",
+      "price": 6162,
+      "headCount": 1797
+    },
+    {
+      "date": "2026-10-13",
+      "weekday": "화",
+      "price": 6062,
+      "headCount": 1952
+    },
+    {
+      "date": "2026-10-14",
+      "weekday": "수",
+      "price": 5922,
+      "headCount": 1937
+    },
+    {
+      "date": "2026-10-15",
+      "weekday": "목",
+      "price": 5943,
+      "headCount": 1491
+    },
+    {
+      "date": "2026-10-16",
+      "weekday": "금",
+      "price": 5631,
+      "headCount": 754
+    },
+    {
+      "date": "2026-10-19",
+      "weekday": "월",
+      "price": 5982,
+      "headCount": 1810
+    },
+    {
+      "date": "2026-10-20",
+      "weekday": "화",
+      "price": 5841,
+      "headCount": 1885
+    },
+    {
+      "date": "2026-10-21",
+      "weekday": "수",
+      "price": 5858,
+      "headCount": 1528
+    },
+    {
+      "date": "2026-10-22",
+      "weekday": "목",
+      "price": 5716,
+      "headCount": 1624
+    },
+    {
+      "date": "2026-10-23",
+      "weekday": "금",
+      "price": 5425,
+      "headCount": 1077
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": "월",
+      "price": 5642,
+      "headCount": 1764
+    },
+    {
+      "date": "2026-10-27",
+      "weekday": "화",
+      "price": 5621,
+      "headCount": 1766
+    },
+    {
+      "date": "2026-10-28",
+      "weekday": "수",
+      "price": 5620,
+      "headCount": 1768
+    },
+    {
+      "date": "2026-10-29",
+      "weekday": "목",
+      "price": 5539,
+      "headCount": 1618
+    },
+    {
+      "date": "2026-10-30",
+      "weekday": "금",
+      "price": 5394,
+      "headCount": 847
+    },
+    {
+      "date": "2026-11-02",
+      "weekday": "월",
+      "price": 5447,
+      "headCount": 1950
+    },
+    {
+      "date": "2026-11-03",
+      "weekday": "화",
+      "price": 5563,
+      "headCount": 1813
+    },
+    {
+      "date": "2026-11-04",
+      "weekday": "수",
+      "price": 5570,
+      "headCount": 1660
+    },
+    {
+      "date": "2026-11-05",
+      "weekday": "목",
+      "price": 5565,
+      "headCount": 1615
+    },
+    {
+      "date": "2026-11-06",
+      "weekday": "금",
+      "price": 5443,
+      "headCount": 803
+    },
+    {
+      "date": "2026-11-09",
+      "weekday": "월",
+      "price": 5611,
+      "headCount": 1802
+    },
+    {
+      "date": "2026-11-10",
+      "weekday": "화",
+      "price": 5667,
+      "headCount": 1788
+    },
+    {
+      "date": "2026-11-11",
+      "weekday": "수",
+      "price": 5654,
+      "headCount": 1802
+    },
+    {
+      "date": "2026-11-12",
+      "weekday": "목",
+      "price": 5603,
+      "headCount": 1628
+    },
+    {
+      "date": "2026-11-13",
+      "weekday": "금",
+      "price": 5436,
+      "headCount": 921
+    },
+    {
+      "date": "2026-11-16",
+      "weekday": "월",
+      "price": 5574,
+      "headCount": 1953
+    },
+    {
+      "date": "2026-11-17",
+      "weekday": "화",
+      "price": 5649,
+      "headCount": 1841
+    },
+    {
+      "date": "2026-11-18",
+      "weekday": "수",
+      "price": 5672,
+      "headCount": 1901
+    },
+    {
+      "date": "2026-11-19",
+      "weekday": "목",
+      "price": 5640,
+      "headCount": 1668
+    },
+    {
+      "date": "2026-11-20",
+      "weekday": "금",
+      "price": 5421,
+      "headCount": 957
+    },
+    {
+      "date": "2026-11-23",
+      "weekday": "월",
+      "price": 5608,
+      "headCount": 1950
+    },
+    {
+      "date": "2026-11-24",
+      "weekday": "화",
+      "price": 5671,
+      "headCount": 1920
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "수",
+      "price": 5662,
+      "headCount": 1818
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "목",
+      "price": 5626,
+      "headCount": 1672
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "금",
+      "price": 5449,
+      "headCount": 960
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "월",
+      "price": 5591,
+      "headCount": 1984
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "화",
+      "price": 5734,
+      "headCount": 1577
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "수",
+      "price": 5779,
+      "headCount": 1754
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "목",
+      "price": 5684,
+      "headCount": 1892
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "금",
+      "price": 5493,
+      "headCount": 890
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "월",
+      "price": 5614,
+      "headCount": 2043
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "화",
+      "price": 5690,
+      "headCount": 1892
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "수",
+      "price": 5661,
+      "headCount": 1882
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "목",
+      "price": 5552,
+      "headCount": 1942
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "금",
+      "price": 5369,
+      "headCount": 863
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "월",
+      "price": 5676,
+      "headCount": 1763
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "화",
+      "price": 5708,
+      "headCount": 1740
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "수",
+      "price": 5558,
+      "headCount": 2031
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "목",
+      "price": 5485,
+      "headCount": 1651
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "금",
+      "price": 5409,
+      "headCount": 936
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "월",
+      "price": 5616,
+      "headCount": 1745
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "화",
+      "price": 5635,
+      "headCount": 1932
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "수",
+      "price": 5500,
+      "headCount": 1852
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "목",
+      "price": 5294,
+      "headCount": 1678
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "월",
+      "price": 5474,
+      "headCount": 2045
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "화",
+      "price": 5494,
+      "headCount": 1990
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "수",
+      "price": 5436,
+      "headCount": 1886
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "목",
+      "price": 4977,
+      "headCount": 1274
+    }
+  ]
 }
